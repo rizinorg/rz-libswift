@@ -1,3 +1,5 @@
+# This library has been superseded by https://github.com/rizinorg/rz-libdemangle/tree/main/src/swift
+
 # Swift demangler for RizinOrg
 
 Apple commit hash `bc0760083da77a8b90c8618b6887316c9538b00d`
